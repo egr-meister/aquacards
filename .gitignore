@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.p12
+*.keystore
+*.jks
+*.orig.*
+*.log
+.DS_Store
